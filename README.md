@@ -42,6 +42,10 @@ flowchart LR
 | Receipt photos on the server | ✅ Tesseract OCR (free), or manual entry |
 | AI Hub chat, meal photo recognition, gift ideas, AI receipt reading | ⛔ hidden (`EXPO_PUBLIC_ENABLE_AI=0`, server `AI_PROVIDER=offline`) |
 
+ ## Greek Supermarket Price Comparison
+
+Home Helper will also include a Greek supermarket price comparison feature. Users will be able to compare product prices across Greek supermarkets and convenience stores, find the cheapest store for each shopping-list item, and identify the lowest-cost shopping basket. It will support supermarket selection, product and barcode matching, price tracking, receipt scanning and user-submitted prices, helping households find the best prices and save money when shopping.
+
 The AI code is still in the repo. Setting `EXPO_PUBLIC_ENABLE_AI=1` brings the extras back, and each user then pastes their own Anthropic key.
 
 ## Security for a real household
